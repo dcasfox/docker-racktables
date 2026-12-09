@@ -62,7 +62,7 @@ RUN apk --no-cache update \
 
 ARG RACKTABLES_VERSION
 ENV RACKTABLES_PATH /racktables
-RUN wget -q https://github.com/dcasfox/racktables/archive/CMDB-RackTables-$RACKTABLES_VERSION.tar.gz \
+RUN wget -q https://github.com/dcasfox/racktables/archive/refs/tags/CMDB-RackTables-$RACKTABLES_VERSION.tar.gz \
         && tar -xzf CMDB-RackTables-$RACKTABLES_VERSION.tar.gz \
         && rm CMDB-RackTables-$RACKTABLES_VERSION.tar.gz \
         && mv racktables-CMDB-RackTables-$RACKTABLES_VERSION $RACKTABLES_PATH
